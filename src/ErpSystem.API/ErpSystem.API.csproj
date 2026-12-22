@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- Infrastructure is referenced only so Program.cs can register it. Controllers use Application only. -->
+  <ItemGroup>
+    <ProjectReference Include="..\ErpSystem.Application\ErpSystem.Application.csproj" />
+    <ProjectReference Include="..\ErpSystem.Infrastructure\ErpSystem.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+  </ItemGroup>
+
+</Project>
