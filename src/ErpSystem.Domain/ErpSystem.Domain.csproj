@@ -1,5 +1,15 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk"><!-- Domain depends on nothing: no projects and no packages. -->
 
-  <!-- Domain depends on nothing: no projects and no packages. -->
 
+  <ItemGroup>
+    <Folder Include="Collaboration\" />
+    <Folder Include="Common\" />
+    <Folder Include="Organisation\" />
+    <Folder Include="SharedService\" />
+    <Folder Include="Sla\" />
+    <Folder Include="Teams\" />
+    <Folder Include="WorkDomains\" />
+    <Folder Include="Workflow\" />
+    <Folder Include="WorkItems\" />
+  </ItemGroup>
 </Project>
