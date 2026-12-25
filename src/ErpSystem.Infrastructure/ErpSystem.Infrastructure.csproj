@@ -10,4 +10,16 @@
     <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="BackgroundJobs\" />
+    <Folder Include="Email\" />
+    <Folder Include="Files\" />
+    <Folder Include="Identity\" />
+    <Folder Include="Permissions\" />
+    <Folder Include="Persistence\Configurations\" />
+    <Folder Include="Persistence\Migrations\" />
+    <Folder Include="Persistence\Repositories\" />
+    <Folder Include="Persistence\Seed\" />
+  </ItemGroup>
+
 </Project>
